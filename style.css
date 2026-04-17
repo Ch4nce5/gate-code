@@ -1,0 +1,100 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f4f4f9;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    padding: 15px;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#searchBar {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box; /* Important for mobile */
+}
+
+#codeList {
+    padding: 15px;
+}
+
+#addBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #007bff;
+    color: white;
+    font-size: 30px;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.code-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+button:active {
+    opacity: 0.7; /* Gives a little visual feedback when you tap */
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10; /* Ensures it stays above the cards while scrolling */
+    background: #f4f4f9; 
+    padding-bottom: 10px;
+}
+
+/* Default Light Colors */
+:root {
+    --bg-color: #f4f4f9;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --header-bg: #ffffff;
+}
+
+/* Dark Mode Colors */
+body.dark-theme {
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --text-color: #e0e0e0;
+    --header-bg: #1e1e1e;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: 0.3s; /* Makes the fade look smooth */
+}
+
+header {
+    background: var(--header-bg);
+}
+
+.code-card {
+    background: var(--card-bg);
+    color: var(--text-color);
+    border-bottom: 1px solid #333; /* Separator for dark mode */
+}
+
+#searchBar {
+    background: var(--card-bg);
+    color: var(--text-color);
+    border: 1px solid #444;
+}
